@@ -1,4 +1,4 @@
-Welcome to the ws-vagrant-learning wiki!
+#Welcome to the ws-vagrant-learning wiki!#
 
 $ vagrant --version
 
